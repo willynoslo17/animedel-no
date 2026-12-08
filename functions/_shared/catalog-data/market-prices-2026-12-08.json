@@ -1,0 +1,27 @@
+[
+ {
+  "pid": "1530084732967596032",
+  "sku": "CJMY1491317",
+  "name": "Klorestativ med labyrint og ball for katt",
+  "priceNok": 349,
+  "supplierCostMaxUsd": 9.2223,
+  "fallbackFreightUsd": 15,
+  "landedCostNok": 261.6,
+  "netAfterMvaFeesNok": 268.73,
+  "profitNokNoShipping": 7.13,
+  "certificateRequired": false,
+  "competitors": [
+   {
+    "shop": "zooplus CanadianCat PlayPlate kattelekeplass",
+    "priceNok": 437,
+    "url": "https://www.zooplus.no/shop/katt/katteleker/aktivitetsleker/lekebane/1447227"
+   },
+   {
+    "shop": "Dyrelabb formbart klorebrett med ballbane",
+    "priceNok": 499.99,
+    "url": "https://dyrelabb.no/products/formbart-klorebrett-for-lek-og-kloring-med-ballbane"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+]
