@@ -349,7 +349,7 @@
   /* Storefront rule (owner, 2026-10-02): every product that has an image is shown. */
   /* 2026-10-31 (sincert): only products with a confirmed certificate are shown. Restore with restaurar_por_sku.py. */
   const NORDIC_CERT_ONLY = true;
-  const NORDIC_CERTIFIED = new Set(["1652150308866363392", "CJJT174706201AZ"]);
+  const NORDIC_CERTIFIED = new Set(["1652150308866363392", "CJJT174706201AZ", "pfy-pet-tote", "pfy-pet-poster-art", "pfy-pet-poster-type", "pfy-pet-journal", "pfy-pet-sticker", "pfy-pet-tee-white-s", "pfy-pet-tee-white-m", "pfy-pet-tee-white-l", "pfy-pet-tee-white-xl", "pfy-pet-hoodie-black-s", "pfy-pet-hoodie-black-m", "pfy-pet-hoodie-black-l", "pfy-pet-hoodie-black-xl", "pfy-pet-crew-sand-s", "pfy-pet-crew-sand-m", "pfy-pet-crew-sand-l", "pfy-pet-crew-sand-xl"]);
   function certified(item) { return !NORDIC_CERT_ONLY || [item.externalId, item.cjPid, item.id, item.sku].some(v => v != null && NORDIC_CERTIFIED.has(String(v))); }
   function storefrontItem() {
     return item => Boolean(item && item.image && certified(item));
