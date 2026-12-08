@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var RESP = "ML Internasjonal Handel, Norbygata 19, 0187 Oslo, Norge · kontakt@mlinternasjonal.no";
-  var MAKER = { Germany: "Textildruck Europa GmbH, Tyskland (trykkpartner via Printify)", "Czech Republic": "OPT OnDemand s.r.o., Tsjekkia (trykkpartner via Printify)" };
+  var MAKER = { Germany: "Textildruck Europa GmbH, Tyskland (trykkpartner)", "Czech Republic": "OPT OnDemand s.r.o., Tsjekkia (trykkpartner)" };
   var byImg = {};
   function key(u) { return String(u || "").split("?")[0]; }
   function tag() {
@@ -12,7 +12,7 @@
       if (!p || !card || card.querySelector(".gpsr")) return;
       var d = document.createElement("details"); d.className = "gpsr";
       d.style.cssText = "font-size:11px;color:#666;margin:6px 0";
-      d.innerHTML = "<summary style=\"cursor:pointer\">Produktsikkerhet (GPSR)</summary><div>Produsent: " + (MAKER[p.origin] || "Trykkpartner i EU via Printify") +
+      d.innerHTML = "<summary style=\"cursor:pointer\">Produktsikkerhet (GPSR)</summary><div>Produsent: " + (MAKER[p.origin] || "Trykkpartner i EU") +
         "<br>Ansvarlig markedsfører i EØS: " + RESP + "<br>Vare-ID: " + p.sku + "</div>";
       var btn = card.querySelector("button"); (btn ? btn.parentNode.insertBefore(d, btn) : card.appendChild(d));
     });

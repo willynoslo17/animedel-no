@@ -69,7 +69,14 @@
     "printifyProductId": "6ab99ad147b73c70af057e30",
     "printifyVariantId": "79434",
     "printifyMatch": "id",
-    "priceNok": 359
+    "priceNok": 359,
+    "supplierPriceUsd": 13.0,
+    "shippingNoUsd": 7.29,
+    "retailNok": 299,
+    "suggestedRetailUsd": 26.46,
+    "blueprintId": 731,
+    "printProviderId": 26,
+    "matchType": "tote"
   },
   {
     "id": "pfy-pet-poster-art",
@@ -90,7 +97,14 @@
     "printifyProductId": "6ab99ad447b73c70af057e31",
     "printifyVariantId": "62339",
     "printifyMatch": "id",
-    "priceNok": 199
+    "priceNok": 199,
+    "supplierPriceUsd": 7.09,
+    "shippingNoUsd": 8.49,
+    "retailNok": 229,
+    "suggestedRetailUsd": 20.27,
+    "blueprintId": 443,
+    "printProviderId": 30,
+    "matchType": "poster"
   },
   {
     "id": "pfy-pet-poster-type",
@@ -111,7 +125,14 @@
     "printifyProductId": "6ab99ad6c7ff4703c3023c79",
     "printifyVariantId": "62339",
     "printifyMatch": "id",
-    "priceNok": 199
+    "priceNok": 199,
+    "supplierPriceUsd": 7.09,
+    "shippingNoUsd": 8.49,
+    "retailNok": 229,
+    "suggestedRetailUsd": 20.27,
+    "blueprintId": 443,
+    "printProviderId": 30,
+    "matchType": "poster"
   },
   {
     "id": "pfy-pet-journal",
@@ -135,7 +156,14 @@
     "printifyProductId": "6ab99ad996b32fab510a3997",
     "printifyVariantId": "65483",
     "printifyMatch": "id",
-    "priceNok": 239
+    "priceNok": 239,
+    "supplierPriceUsd": 8.82,
+    "shippingNoUsd": 8.79,
+    "retailNok": 259,
+    "suggestedRetailUsd": 22.92,
+    "blueprintId": 475,
+    "printProviderId": 30,
+    "matchType": "notebook"
   },
   {
     "id": "pfy-pet-sticker",
@@ -157,7 +185,14 @@
     "printifyProductId": "6ab99adca0bd120c6301e023",
     "printifyVariantId": "65212",
     "printifyMatch": "id",
-    "priceNok": 109
+    "priceNok": 109,
+    "supplierPriceUsd": 3.89,
+    "shippingNoUsd": 5.59,
+    "retailNok": 149,
+    "suggestedRetailUsd": 13.19,
+    "blueprintId": 476,
+    "printProviderId": 30,
+    "matchType": "sticker"
   },
   {
     "id": "pfy-pet-tee-white-s",
@@ -182,7 +217,14 @@
     "printifyProductId": "6ab99adfa0bd120c6301e027",
     "printifyVariantId": "38163",
     "printifyMatch": "id",
-    "priceNok": 259
+    "priceNok": 259,
+    "supplierPriceUsd": 9.28,
+    "shippingNoUsd": 7.29,
+    "retailNok": 299,
+    "suggestedRetailUsd": 26.46,
+    "blueprintId": 145,
+    "printProviderId": 26,
+    "matchType": "tee"
   },
   {
     "id": "pfy-pet-tee-white-m",
@@ -207,7 +249,14 @@
     "printifyProductId": "6ab99adfa0bd120c6301e027",
     "printifyVariantId": "38177",
     "printifyMatch": "id",
-    "priceNok": 259
+    "priceNok": 259,
+    "supplierPriceUsd": 9.28,
+    "shippingNoUsd": 7.29,
+    "retailNok": 299,
+    "suggestedRetailUsd": 26.46,
+    "blueprintId": 145,
+    "printProviderId": 26,
+    "matchType": "tee"
   },
   {
     "id": "pfy-pet-tee-white-l",
@@ -232,7 +281,14 @@
     "printifyProductId": "6ab99adfa0bd120c6301e027",
     "printifyVariantId": "38191",
     "printifyMatch": "id",
-    "priceNok": 259
+    "priceNok": 259,
+    "supplierPriceUsd": 9.28,
+    "shippingNoUsd": 7.29,
+    "retailNok": 299,
+    "suggestedRetailUsd": 26.46,
+    "blueprintId": 145,
+    "printProviderId": 26,
+    "matchType": "tee"
   },
   {
     "id": "pfy-pet-tee-white-xl",
@@ -257,7 +313,14 @@
     "printifyProductId": "6ab99adfa0bd120c6301e027",
     "printifyVariantId": "38205",
     "printifyMatch": "id",
-    "priceNok": 259
+    "priceNok": 259,
+    "supplierPriceUsd": 9.28,
+    "shippingNoUsd": 7.29,
+    "retailNok": 299,
+    "suggestedRetailUsd": 26.46,
+    "blueprintId": 145,
+    "printProviderId": 26,
+    "matchType": "tee"
   },
   {
     "id": "pfy-pet-hoodie-black-s",
@@ -282,7 +345,14 @@
     "printifyProductId": "6ab99ae27a233ab55706a949",
     "printifyVariantId": "32918",
     "printifyMatch": "id",
-    "priceNok": 689
+    "priceNok": 689,
+    "supplierPriceUsd": 25.48,
+    "shippingNoUsd": 10.89,
+    "retailNok": 649,
+    "suggestedRetailUsd": 57.43,
+    "blueprintId": 77,
+    "printProviderId": 26,
+    "matchType": "hoodie"
   },
   {
     "id": "pfy-pet-hoodie-black-m",
@@ -307,7 +377,14 @@
     "printifyProductId": "6ab99ae27a233ab55706a949",
     "printifyVariantId": "32919",
     "printifyMatch": "id",
-    "priceNok": 689
+    "priceNok": 689,
+    "supplierPriceUsd": 25.48,
+    "shippingNoUsd": 10.89,
+    "retailNok": 649,
+    "suggestedRetailUsd": 57.43,
+    "blueprintId": 77,
+    "printProviderId": 26,
+    "matchType": "hoodie"
   },
   {
     "id": "pfy-pet-hoodie-black-l",
@@ -332,7 +409,14 @@
     "printifyProductId": "6ab99ae27a233ab55706a949",
     "printifyVariantId": "32920",
     "printifyMatch": "id",
-    "priceNok": 689
+    "priceNok": 689,
+    "supplierPriceUsd": 25.48,
+    "shippingNoUsd": 10.89,
+    "retailNok": 649,
+    "suggestedRetailUsd": 57.43,
+    "blueprintId": 77,
+    "printProviderId": 26,
+    "matchType": "hoodie"
   },
   {
     "id": "pfy-pet-hoodie-black-xl",
@@ -357,7 +441,14 @@
     "printifyProductId": "6ab99ae27a233ab55706a949",
     "printifyVariantId": "32921",
     "printifyMatch": "id",
-    "priceNok": 689
+    "priceNok": 689,
+    "supplierPriceUsd": 25.48,
+    "shippingNoUsd": 10.89,
+    "retailNok": 649,
+    "suggestedRetailUsd": 57.43,
+    "blueprintId": 77,
+    "printProviderId": 26,
+    "matchType": "hoodie"
   },
   {
     "id": "pfy-pet-crew-sand-s",
@@ -382,7 +473,14 @@
     "printifyProductId": "6ab99ae47a233ab55706a94a",
     "printifyVariantId": "25394",
     "printifyMatch": "id",
-    "priceNok": 559
+    "priceNok": 559,
+    "supplierPriceUsd": 20.39,
+    "shippingNoUsd": 10.89,
+    "retailNok": 549,
+    "suggestedRetailUsd": 48.58,
+    "blueprintId": 49,
+    "printProviderId": 26,
+    "matchType": "crewneck"
   },
   {
     "id": "pfy-pet-crew-sand-m",
@@ -407,7 +505,14 @@
     "printifyProductId": "6ab99ae47a233ab55706a94a",
     "printifyVariantId": "25425",
     "printifyMatch": "id",
-    "priceNok": 559
+    "priceNok": 559,
+    "supplierPriceUsd": 20.39,
+    "shippingNoUsd": 10.89,
+    "retailNok": 549,
+    "suggestedRetailUsd": 48.58,
+    "blueprintId": 49,
+    "printProviderId": 26,
+    "matchType": "crewneck"
   },
   {
     "id": "pfy-pet-crew-sand-l",
@@ -432,7 +537,14 @@
     "printifyProductId": "6ab99ae47a233ab55706a94a",
     "printifyVariantId": "25456",
     "printifyMatch": "id",
-    "priceNok": 559
+    "priceNok": 559,
+    "supplierPriceUsd": 20.39,
+    "shippingNoUsd": 10.89,
+    "retailNok": 549,
+    "suggestedRetailUsd": 48.58,
+    "blueprintId": 49,
+    "printProviderId": 26,
+    "matchType": "crewneck"
   },
   {
     "id": "pfy-pet-crew-sand-xl",
@@ -457,6 +569,13 @@
     "printifyProductId": "6ab99ae47a233ab55706a94a",
     "printifyVariantId": "25487",
     "printifyMatch": "id",
-    "priceNok": 559
+    "priceNok": 559,
+    "supplierPriceUsd": 20.39,
+    "shippingNoUsd": 10.89,
+    "retailNok": 549,
+    "suggestedRetailUsd": 48.58,
+    "blueprintId": 49,
+    "printProviderId": 26,
+    "matchType": "crewneck"
   }
 ]

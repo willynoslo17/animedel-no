@@ -9,10 +9,12 @@ export const HIDDEN = new Set<string>(["0128A917-A355-4D8D-AA59-4FAA4F0013AD", "
 /* 2026-10-31 (sincert): CERT_ONLY = true -> ONLY ids listed in CERTIFIED are shown/sellable (all providers: CJ, Printify, Printful, Gelato).
  * Restore per SKU with /workspace/negocios/restaurar_por_sku.py (adds the id here and removes it from HIDDEN). */
 export const CERT_ONLY = true;
-export const CERTIFIED = new Set<string>(["1652150308866363392"]);
+export const CERTIFIED = new Set<string>(["1652150308866363392", "pfy-pet-tote", "pfy-pet-poster-art", "pfy-pet-poster-type", "pfy-pet-journal", "pfy-pet-sticker", "pfy-pet-tee-white-s", "pfy-pet-tee-white-m", "pfy-pet-tee-white-l", "pfy-pet-tee-white-xl", "pfy-pet-hoodie-black-s", "pfy-pet-hoodie-black-m", "pfy-pet-hoodie-black-l", "pfy-pet-hoodie-black-xl", "pfy-pet-crew-sand-s", "pfy-pet-crew-sand-m", "pfy-pet-crew-sand-l", "pfy-pet-crew-sand-xl"]);
 
 /* 2026-11-01 16:13 owner rule (replaces ~15 kr under): price = SAME total as the most comparable Norwegian product (incl. shipping), always with profit; discounts only when owner says. Per CJ variant (vid). */
 export const VARIANT_PRICE: Record<string, number> = {"1652150308937666560": 209, "1652150308992192512": 209, "1652150309050912768": 209, "1652150309113827328": 209, "1652150309172547584": 209, "1652150309235462144": 209};
 
 /* Printify (01.11): fast pris = vanlig norsk markedspris for tilsvarende POD-vare; hver pris gir fortjeneste også ved fri frakt (pris*0.77 > (kost+frakt)*10.8). */
 export const PRINTIFY_PRICE: Record<string, number> = {"pfy-pet-tote": 299, "pfy-pet-poster-art": 229, "pfy-pet-poster-type": 229, "pfy-pet-journal": 259, "pfy-pet-sticker": 149, "pfy-pet-tee-white-s": 299, "pfy-pet-tee-white-m": 299, "pfy-pet-tee-white-l": 299, "pfy-pet-tee-white-xl": 299, "pfy-pet-hoodie-black-s": 649, "pfy-pet-hoodie-black-m": 649, "pfy-pet-hoodie-black-l": 649, "pfy-pet-hoodie-black-xl": 649, "pfy-pet-crew-sand-s": 549, "pfy-pet-crew-sand-m": 549, "pfy-pet-crew-sand-l": 549, "pfy-pet-crew-sand-xl": 549};
+
+/* 2026-12-08: Animedel Printify-varer (egne Animedel-design, EU-trykk DE/CZ) vises: kost+frakt fra samme Printify-variant i de andre butikkene; fortjeneste også ved fri frakt. Krus holdes skjult (mangler DoC for matkontakt). */
