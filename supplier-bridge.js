@@ -45,7 +45,12 @@
   const BACKGROUND_TIMEOUT_MS = 30000;
   const BACKGROUND_SOURCES = ["gelato"];
   /* Owner decision 2026-10-17: only the store's real CJ products are shown; Printify/Gelato/Printful (POD merch) are off. */
-  const SOURCE_ORDER = ["cj"];
+  /* 2026-12-08: Willy approved batch 1 (17 EU-printed Printify products). Printify is on for Animedel ONLY, and only for the ids in PRINTIFY_ALLOW. */
+  const SOURCE_ORDER = ["cj", "printify"];
+  /* Explicit allow-list (batch 1): EU print location only (Germany / Czech Republic). Mugs and any other Printify item stay invisible. */
+  const PRINTIFY_ALLOW = new Set(["pfy-pet-tote", "pfy-pet-poster-art", "pfy-pet-poster-type", "pfy-pet-journal", "pfy-pet-sticker", "pfy-pet-tee-white-s", "pfy-pet-tee-white-m", "pfy-pet-tee-white-l", "pfy-pet-tee-white-xl", "pfy-pet-hoodie-black-s", "pfy-pet-hoodie-black-m", "pfy-pet-hoodie-black-l", "pfy-pet-hoodie-black-xl", "pfy-pet-crew-sand-s", "pfy-pet-crew-sand-m", "pfy-pet-crew-sand-l", "pfy-pet-crew-sand-xl"]);
+  const PRINTIFY_EU_ORIGINS = new Set(["Germany", "Czech Republic"]);
+  function printifyAllowed(item) { return Boolean(item) && PRINTIFY_ALLOW.has(String(item.id)) && PRINTIFY_EU_ORIGINS.has(String(item.origin || "")); }
   /** Customer-facing (Norwegian) names for supplier category values. Per-store overrides: config.catMap. */
   const CAT_NB = {
     "apparel": "Klær",
@@ -274,17 +279,18 @@
   async function loadPodCatalog(provider, category, query) {
     if (!SOURCE_ORDER.includes(provider)) return []; // POD sources disabled: no request, nothing rendered
     const q = encodeURIComponent(podQuery(query || ""));
-    const apiItems = await loadApiProducts(ENDPOINTS[provider] + "?q=" + q, BACKGROUND_SOURCES.includes(provider) ? BACKGROUND_TIMEOUT_MS : SOURCE_TIMEOUT_MS);
+    let apiItems = await loadApiProducts(ENDPOINTS[provider] + "?q=" + q, BACKGROUND_SOURCES.includes(provider) ? BACKGROUND_TIMEOUT_MS : SOURCE_TIMEOUT_MS);
+    if (provider === "printify") apiItems = apiItems.filter(printifyAllowed); // only the approved EU-printed batch
     if (apiItems.length) {
       return apiItems.map((item, index) => curated({ ...item, provider }, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
     }
     // Printify may still use curated selected JSON. Gelato/Printful NEVER use *-selected clones.
     if (provider === "printify") {
-      const selected = await loadJson(LOCAL_FILES.printify);
+      const selected = (await loadJson(LOCAL_FILES.printify)).filter(printifyAllowed);
       if (selected.length) {
         return selected.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
       }
-      const fallback = await loadJson(LOCAL_FILES.printifyFallback);
+      const fallback = (await loadJson(LOCAL_FILES.printifyFallback)).filter(printifyAllowed);
       return fallback.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
     }
     // Empty local fallback only (never gelato-selected / printful-selected)

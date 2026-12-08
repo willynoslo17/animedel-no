@@ -24,7 +24,7 @@ export function linkedProducts(rows: unknown = LINKED) {
     .map((p: any) => ({
       id: String(p.id),
       sku: String(p.sku || ""),
-      supplier: "Printify",
+      supplier: "Animedel",
       provider: "printify",
       printifyProductId: String(p.printifyProductId),
       printifyVariantId: String(p.printifyVariantId),
