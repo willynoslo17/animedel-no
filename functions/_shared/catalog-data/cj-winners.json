@@ -34,6 +34,13 @@
     "pet bowl"
   ],
   "pids": [
+    "E56F2F51-DE05-49AB-8968-9AE77ED01465",
+    "04B6F999-EC9F-4F35-B0AC-CC2885F8ADF9",
+    "1423825087013982208",
+    "1598228276567355392",
+    "A619FBBF-F23E-4290-B6C8-3E9FAC227792",
+    "1659039459716894720",
+    "B6FFB024-6B6D-47E3-A3D4-3FD9926F2D73",
     "1652150308866363392",
     "FC14FBC6-7138-4878-99F7-289DBFB9D536",
     "1650398167256535040",
@@ -102,6 +109,83 @@
   "include": "\\b(pets?|dogs?|cats?|kittens?|puppy|puppies|doggy|kitty|feline|canine|leash|harness|collar)\\b",
   "exclude": "\\b(usb|electric\\w*|rechargeable|led|leds|smart|automatic|wireless|battery|batteries|charging|charger|bluetooth|gps|camera|fountain|ultrasonic|laser|lamp|lights?|light-up|luminous|glowing|heated|heating|heater|fan|vacuum|inflator|power bank|speaker|sensor|solar|digital|display|remote|motor|timer|humidifier|diffuser|projector|clock|plug|socket|volt|12v|24v)\\b|\\b(bird|fish|aquarium|reptile|hamster|rabbit|chicken|horse|human|women|men's|baby|kids?)\\b",
   "products": [
+    {
+      "id": "E56F2F51-DE05-49AB-8968-9AE77ED01465",
+      "sku": "CJJJCWGY00087",
+      "name": "Varm hundeseng for vinter og innekos",
+      "nameEn": "Winter Warm Pet Bed Dog Nest",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/15095520/4435342205_527256225.jpg",
+      "supplierPriceMaxUsd": 12.57,
+      "keyword": "pet bed",
+      "description": "Myk og lun hundeseng med forhøyet kant som gir trygg og behagelig hvile for hund og katt."
+    },
+    {
+      "id": "04B6F999-EC9F-4F35-B0AC-CC2885F8ADF9",
+      "sku": "CJJJCWGY01769",
+      "name": "Slitesterkt hundebånd til daglig tur",
+      "nameEn": "Dog leash dog leash dog collar",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/20200526/4348109695262.jpg",
+      "supplierPriceMaxUsd": 1.67,
+      "keyword": "dog leash",
+      "description": "Praktisk og solid kobbel til hund for komfortable gåturer i hverdagen."
+    },
+    {
+      "id": "1423825087013982208",
+      "sku": "CJCC1242562",
+      "name": "Polstret antitrekk-sele med refleks for hund",
+      "nameEn": "No Pull Dog Harness Reflective Adjustable Soft Padded Pet Vest Harness",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/af0f7d03-05f2-4b89-b9a4-c90f8f993988.jpg",
+      "supplierPriceMaxUsd": 8.12,
+      "keyword": "dog harness",
+      "description": "Justerbar og mykt polstret hundesele med refleksdetaljer som fordeler trykket jevnt og reduserer trekking på tur."
+    },
+    {
+      "id": "1598228276567355392",
+      "sku": "CJJT1625352",
+      "name": "Justerbart halsbånd for hund",
+      "nameEn": "Dog Collar Neck Collar Pet Leash",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/89bbd0f6-8f50-4ec2-9a87-94147bab0c78.jpg",
+      "supplierPriceMaxUsd": 1.29,
+      "keyword": "dog collar",
+      "description": "Lett og komfortabelt hundehalsbånd med enkel justering og sikkert festeøye for kobbel."
+    },
+    {
+      "id": "A619FBBF-F23E-4290-B6C8-3E9FAC227792",
+      "sku": "CJJJJTFZ00792",
+      "name": "Strikket hundegenser med tre striper",
+      "nameEn": "Corgi Schnauzer pet fashion brand three-stripe dog sweater spoof autumn and winter sports dog clothes",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/2042/10510085159405.jpg",
+      "supplierPriceMaxUsd": 5.03,
+      "keyword": "dog sweater",
+      "description": "Varm og kul hundegenser for høst og vinter som sitter godt på små og mellomstore hunder."
+    },
+    {
+      "id": "1659039459716894720",
+      "sku": "CJGY1760270",
+      "name": "Pelsbørste som fjerner løse hår for hund og katt",
+      "nameEn": "Pet Comb Cat Dog To Remove Floating Hair Pet Hair Brush Hair Removal Artifact Pet Grooming Brush Supplies Self Cleaning Comb Pet Products",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/b9574ab4-687e-47f5-b24a-3ab8ac5a4afb.jpg",
+      "supplierPriceMaxUsd": 1.9,
+      "keyword": "pet brush",
+      "description": "Skånsom børste og kam som effektivt fjerner løs underull og pels fra både hund og katt."
+    },
+    {
+      "id": "B6FFB024-6B6D-47E3-A3D4-3FD9926F2D73",
+      "sku": "CJJJCWGY03039",
+      "name": "Bærbar bæsjeposeholder til hundebånd",
+      "nameEn": "Portable Cats Dogs Garbage Bag Holder Pet Poop Bags Carrier Dispenser",
+      "category": "Dyreutstyr",
+      "image": "https://cf.cjdropshipping.com/20200917/926008177640.jpg",
+      "supplierPriceMaxUsd": 0.73,
+      "keyword": "poop bag dispenser",
+      "description": "Kompakt og lett dispenser for hundeposer som enkelt festes på båndet eller vesken på tur."
+    },
     {
       "id": "FC14FBC6-7138-4878-99F7-289DBFB9D536",
       "sku": "CJJJCWGY02714",
